@@ -6,6 +6,6 @@ A tela **Visão geral** da Nexo reúne saldo disponível, movimentações recent
 
 ## Como abrir
 
-Extraia o ZIP e abra `index.html` diretamente em um navegador. Mantenha `style.css` e `tailwind.css` na mesma pasta. Não é necessário instalar nada, iniciar um servidor ou ter conexão com a internet.
+Extraia o ZIP e abra `index.html` diretamente em um navegador. Mantenha `style.css` na mesma pasta. Não é necessário instalar nada nem iniciar um servidor. Para exibir a estilização completa, o navegador precisa acessar o Play CDN.
 
-O layout responsivo usa Tailwind CSS 3.4.17 via Play CDN e um CSS complementar separado do HTML. Se o CDN não carregar ou o JavaScript estiver desativado, a página usa o arquivo local `tailwind.css`. A tela apresenta dados fictícios e não realiza transações.
+O layout responsivo usa Tailwind CSS 4 via Play CDN, com classes no HTML, e CSS complementar em `style.css`. Sem internet, o HTML e os estilos locais continuam acessíveis, mas o layout completo do Tailwind não é aplicado. A tela apresenta dados fictícios e não realiza transações.

@@ -5,13 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Visão geral da Nexo, protótipo de carteira digital para a FIAP.">
   <title>Nexo | Visão geral da carteira</title>
-  <link id="tailwind-fallback" rel="preload" href="tailwind.css" as="style">
-  <script src="https://cdn.tailwindcss.com/3.4.17"
-          onerror="document.getElementById('tailwind-fallback').rel = 'stylesheet'"></script>
-  <noscript><link rel="stylesheet" href="tailwind.css"></noscript>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="min-h-screen antialiased">
+<body class="min-h-screen">
   <div class="shell min-h-screen lg:grid">
     <aside class="sidebar hidden lg:block">
       <a class="brand" href="#inicio"><strong>nexo</strong><span>CARTEIRA DIGITAL</span></a>
@@ -26,7 +23,7 @@
     </aside>
     <main id="inicio" class="main-content">
       <header class="topbar flex items-center justify-between gap-4">
-        <a class="brand mobile-brand lg:!hidden" href="#inicio"><strong>nexo</strong><span>CARTEIRA DIGITAL</span></a>
+        <a class="brand mobile-brand lg:hidden" href="#inicio"><strong>nexo</strong><span>CARTEIRA DIGITAL</span></a>
         <p>Olá, Ana</p>
         <span class="avatar" role="img" aria-label="Iniciais da conta: AS">AS</span>
       </header>
@@ -36,24 +33,24 @@
           <h1>Visão geral</h1>
           <p>Acompanhe sua carteira e escolha o próximo passo.</p>
         </header>
-        <div class="cards grid gap-6 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
-          <section class="balance" aria-labelledby="saldo">
+        <div class="cards grid grid-cols-1 gap-6 lg:grid-cols-5">
+          <section class="balance lg:col-span-3" aria-labelledby="saldo">
             <h2 id="saldo">Saldo disponível</h2>
             <p class="amount">R$ 8.742,60</p>
             <p class="updated">Atualizado agora</p>
             <button class="action action-lime" type="button" disabled aria-describedby="scope">Adicionar saldo</button>
           </section>
 
-          <section class="card quick flex flex-col" aria-labelledby="acoes">
+          <section class="card quick lg:col-span-2" aria-labelledby="acoes">
             <h2 id="acoes">Ações rápidas</h2>
             <p class="support">O que você quer fazer hoje?</p>
-            <div class="quick-actions grid gap-3 min-[420px]:grid-cols-2">
+            <div class="quick-actions grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               <button class="action action-green" type="button" disabled aria-describedby="scope">Transferir</button>
               <a class="action action-outline" href="#movimentacoes">Ver movimentações</a>
             </div>
           </section>
 
-          <section class="card detail" id="movimentacoes" tabindex="-1" aria-labelledby="recentes">
+          <section class="card detail lg:col-span-3" id="movimentacoes" tabindex="-1" aria-labelledby="recentes">
             <h2 id="recentes">Movimentações recentes</h2>
             <p class="support">Últimas atividades da carteira</p>
             <ul class="transactions">
@@ -63,7 +60,7 @@
             </ul>
           </section>
 
-          <section class="card detail summary" aria-labelledby="resumo">
+          <section class="card detail summary lg:col-span-2" aria-labelledby="resumo">
             <h2 id="resumo">Resumo do mês</h2>
             <p class="support">Junho de 2026</p>
             <dl class="month">
