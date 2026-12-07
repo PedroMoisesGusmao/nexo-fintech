@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Visão geral da Nexo, protótipo de carteira digital para a FIAP.">
   <title>Nexo | Visão geral da carteira</title>
-  <link rel="stylesheet" href="tailwind.css">
+  <link id="tailwind-fallback" rel="preload" href="tailwind.css" as="style">
+  <script src="https://cdn.tailwindcss.com/3.4.17"
+          onerror="document.getElementById('tailwind-fallback').rel = 'stylesheet'"></script>
+  <noscript><link rel="stylesheet" href="tailwind.css"></noscript>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="min-h-screen antialiased">

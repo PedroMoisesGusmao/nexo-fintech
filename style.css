@@ -72,12 +72,12 @@ body { margin: 0; color: var(--ink); background: var(--page); font: 15px/1.5 sys
   .topbar { min-height: 103px; }
   .dashboard { padding-top: 22px; }
   .intro { margin-bottom: 32px; }
-  .cards { column-gap: 30px; row-gap: 24px; }
+  .dashboard .cards { column-gap: 30px; row-gap: 24px; }
   .balance, .quick { min-height: 209px; }
   .quick-actions { margin-top: 42px; }
   .detail { min-height: 350px; }
 }
 @media (min-width: 1024px) and (max-width: 1199px) {
   .transaction { grid-template-columns: minmax(68px, .85fr) minmax(0, 2fr) max-content; }
-  .quick-actions { grid-template-columns: minmax(0,1fr); margin-top: 20px; }
+  .quick .quick-actions { grid-template-columns: minmax(0,1fr); margin-top: 20px; }
 }
